@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Zoom Pegasus 40",
+    "price_currency": "INR",
+    "price": 10999,
+    "image": "assets/images/shoe_1.png",
+    "description": "The Nike Air Zoom Pegasus 40 offers a responsive ride with durable comfort for everyday runs.",
+    "brand": "Nike"
+  },
+  {
+    "id": 2,
+    "name": "Nike Air Zoom Pegasus 870",
+    "price_currency": "INR",
+    "price": 12999,
+    "image": "assets/images/shoe_2.png",
+    "description": "A blend of comfort and performance, crafted for runners who go the extra mile.",
+    "brand": "Adidas"
+  },
+  {
+    "id": 3,
+    "name": "Puma Velocity Nitro 3",
+    "price_currency": "INR",
+    "price": 9999,
+    "image": "assets/images/shoe_3.png",
+    "description": "Puma’s lightweight training shoe with advanced NITRO cushioning for maximum energy return.",
+    "brand": "Puma"
+  },
+  {
+    "id": 4,
+    "name": "Skechers New Balance",
+    "price_currency": "INR",
+    "price": 11499,
+    "image": "assets/images/shoe_4.png",
+    "description": "Designed for ultimate comfort and smooth transitions during long-distance runs.",
+    "brand": "New Balance"
+  }
+]
